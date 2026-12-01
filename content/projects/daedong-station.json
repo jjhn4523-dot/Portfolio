@@ -1,0 +1,17 @@
+{
+  "title": "Daedong Station Overview",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.05",
+  "summary": "Wide dusk perspective of a station-area residential development set against the hills.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/daedong-station-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 130
+}

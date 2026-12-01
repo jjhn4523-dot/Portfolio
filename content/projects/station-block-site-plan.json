@@ -1,0 +1,17 @@
+{
+  "title": "Station Block Site Plan",
+  "cat": "vis",
+  "tags": [
+    "Site plan"
+  ],
+  "date": "2017.10",
+  "summary": "Rendered site plan of a station-area block and the green link across the road and stream.",
+  "status": "CG · Site plan",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/station-block-site-plan-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 400
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Organic Garden Street",
+  "cat": "vis",
+  "tags": [
+    "Landscape",
+    "Exterior"
+  ],
+  "date": "2020.05",
+  "summary": "A retail street under a planted bridge deck, mixing shopfronts with garden edges.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/organic-garden-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 740
+}

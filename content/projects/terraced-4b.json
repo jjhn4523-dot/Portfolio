@@ -1,0 +1,17 @@
+{
+  "title": "Terraced Housing, Block 4B",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.10",
+  "summary": "Low-rise terraced housing with stepped, planted balconies under a bright sky.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/terraced-4b-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 240
+}

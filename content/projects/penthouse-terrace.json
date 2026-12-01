@@ -1,0 +1,17 @@
+{
+  "title": "Penthouse Terrace",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2017.07",
+  "summary": "Sunset on a penthouse terrace garden looking out over the city and a linear park.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/penthouse-terrace-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 340
+}

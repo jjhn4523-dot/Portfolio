@@ -1,0 +1,17 @@
+{
+  "title": "Curved-Roof Building Site Plan",
+  "cat": "vis",
+  "tags": [
+    "Site plan"
+  ],
+  "date": "2017.12",
+  "summary": "Rendered site plan of a curved-roof public building, its roof garden and landscaped approach.",
+  "status": "CG · Site plan",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/curved-roof-site-plan-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 390
+}

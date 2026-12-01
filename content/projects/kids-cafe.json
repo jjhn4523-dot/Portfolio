@@ -1,0 +1,18 @@
+{
+  "title": "Kids Café Interior",
+  "cat": "vis",
+  "tags": [
+    "Interior"
+  ],
+  "date": "",
+  "summary": "Interior perspective of a café with timber furniture, pendant lighting and a play area.",
+  "status": "CG · Interior perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/kids-cafe-1.jpg",
+    "/images/kids-cafe-2.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 410
+}

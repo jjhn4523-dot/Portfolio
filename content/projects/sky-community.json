@@ -1,0 +1,20 @@
+{
+  "title": "Sky Community Bridge",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2020.07",
+  "summary": "Dusk aerial of a sky bridge linking residential towers, and the view from its community lounge over the river at night.",
+  "status": "CG · Aerial perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/sky-community-1.jpg",
+    "/images/sky-community-2.jpg",
+    "/images/sky-community-3.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 50
+}

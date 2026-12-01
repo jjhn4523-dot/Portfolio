@@ -1,0 +1,17 @@
+{
+  "title": "Saerom 3D Studio",
+  "cat": "rnd",
+  "tags": [
+    "Web app"
+  ],
+  "date": "2026.10",
+  "summary": "A web app that turns photos into 3D models (GLB, OBJ, STL), with a 3D file viewer for SKP, OBJ, FBX and 3DS planned — rebuilt so other people can sign in and use it.",
+  "status": "Web app · In development",
+  "tools": "Web (HTML, JavaScript)",
+  "images": [
+    "/images/saerom-3d-studio-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 800
+}

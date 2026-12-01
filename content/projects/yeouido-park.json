@@ -1,0 +1,18 @@
+{
+  "title": "Yeouido Park Redesign Competition",
+  "cat": "vis",
+  "tags": [
+    "Landscape"
+  ],
+  "date": "2026.06",
+  "summary": "Competition imagery for the redesign of Yeouido Park, made at Samsung C&T's GSS design team. I modeled the surrounding city and the park site, set up the scene, rendered and post-produced. Building it in 3D surfaced problems the 2D plans hid — ramp connections, short head clearance, crossing circulation — which I worked through with the designers; on a tight schedule, AI tools helped keep quality while cutting time.",
+  "status": "CG · Design competition",
+  "tools": "3ds Max, D5 Render, AutoCAD, AI (ChatGPT, Topaz)",
+  "images": [
+    "/images/yeouido-park-1.jpg",
+    "/images/yeouido-park-2.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 600
+}

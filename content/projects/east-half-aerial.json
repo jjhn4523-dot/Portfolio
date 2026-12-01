@@ -1,0 +1,18 @@
+{
+  "title": "East Half-Aerial",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2019.03",
+  "summary": "Half-aerial at dusk of a residential block with lit courtyards and blossoming trees.",
+  "status": "CG · Aerial",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/east-half-aerial-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 280
+}

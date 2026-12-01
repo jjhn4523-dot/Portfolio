@@ -1,0 +1,17 @@
+{
+  "title": "The V Gallery",
+  "cat": "vis",
+  "tags": [
+    "Landscape"
+  ],
+  "date": "2020.08",
+  "summary": "A curved canopy pavilion opening onto a lawn and water garden at the heart of a residential complex.",
+  "status": "CG · Landscape perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/v-gallery-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 660
+}

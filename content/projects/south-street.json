@@ -1,0 +1,17 @@
+{
+  "title": "South Street Perspective",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.11",
+  "summary": "Daytime street-side perspective of a residential complex and its southern frontage.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/south-street-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 270
+}

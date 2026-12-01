@@ -1,0 +1,17 @@
+{
+  "title": "South Elevation at Dusk",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.09",
+  "summary": "Dusk perspective of a tower group seen across the water.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/riverside-dusk-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 490
+}

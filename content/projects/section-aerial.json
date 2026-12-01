@@ -1,0 +1,18 @@
+{
+  "title": "Underground Section Aerial",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2020.11",
+  "summary": "Cut-away aerial showing the underground levels of a mixed-use development beneath the street.",
+  "status": "CG · Sectional aerial",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/section-aerial-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 450
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Hillside Landscape Path",
+  "cat": "vis",
+  "tags": [
+    "Landscape"
+  ],
+  "date": "2020.09",
+  "summary": "Evening view across a reflecting pool and flowering trees toward the residential towers on the hill.",
+  "status": "CG · Landscape perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/hillside-path-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 650
+}

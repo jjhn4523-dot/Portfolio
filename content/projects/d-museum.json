@@ -1,0 +1,17 @@
+{
+  "title": "D Museum",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2017.05",
+  "summary": "Street-level perspective of a glass museum podium beneath residential towers.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/d-museum-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 430
+}

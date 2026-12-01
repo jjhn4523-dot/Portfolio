@@ -1,0 +1,24 @@
+{
+  "title": "Defects and Their Uses",
+  "cat": "design",
+  "tags": [
+    "Student work"
+  ],
+  "date": "2024.06",
+  "summary": "A graduation project that records what AI image generators get wrong about buildings — stairs that lead nowhere, floors that don't line up, facades that disagree with each other. From about 5,000 AI images, the flaws were rebuilt as 3D models with the errors picked out in red. The aim is not to dismiss AI but to document its traces, and to ask again what human interpretation and judgment bring to architecture.",
+  "status": "Design · Graduation exhibition",
+  "tools": "3ds Max, Rhino, V-Ray, Midjourney, Photoshop, AutoCAD",
+  "images": [
+    "/images/defects-1.jpg",
+    "/images/defects-2.jpg",
+    "/images/defects-3.jpg",
+    "/images/defects-4.jpg",
+    "/images/defects-5.jpg",
+    "/images/defects-6.jpg",
+    "/images/defects-7.jpg",
+    "/images/defects-8.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 510
+}

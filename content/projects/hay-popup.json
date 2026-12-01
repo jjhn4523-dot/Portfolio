@@ -1,0 +1,20 @@
+{
+  "title": "HAY Pop-up Store",
+  "cat": "design",
+  "tags": [
+    "Student work"
+  ],
+  "date": "2023.06",
+  "summary": "Spring/summer and fall/winter pop-up stores for the Danish furniture brand HAY, exploring how materials — terracotta, terrazzo, canvas and planting — change the same space between seasons.",
+  "status": "Design · Coursework",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/hay-popup-1.jpg",
+    "/images/hay-popup-2.jpg",
+    "/images/hay-popup-3.jpg",
+    "/images/hay-popup-4.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 560
+}

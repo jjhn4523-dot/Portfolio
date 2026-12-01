@@ -1,0 +1,17 @@
+{
+  "title": "Residential Entrance at Night",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.03",
+  "summary": "A warm, timber-lit residential entrance framed by planting at night.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/entrance-night-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 360
+}

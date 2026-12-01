@@ -1,0 +1,17 @@
+{
+  "title": "SiteBuilder",
+  "cat": "rnd",
+  "tags": [
+    "MaxScript"
+  ],
+  "date": "2026.10",
+  "summary": "A 3ds Max tool that reads a level drawing (DWG/DXF with spot-level text) and builds the site to match — sidewalks, paving patterns, lawns and mounding at the right heights, with UVs and textures ready for rendering. Inspired by TerrainAxe, made to skip hours of manual site modeling on every landscape job.",
+  "status": "In development · MaxScript",
+  "tools": "3ds Max 2024+, MaxScript",
+  "images": [
+    "/images/sitebuilder-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 770
+}

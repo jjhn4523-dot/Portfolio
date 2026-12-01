@@ -1,0 +1,23 @@
+{
+  "title": "Georgia O'Keeffe Museum",
+  "cat": "design",
+  "tags": [
+    "Student work"
+  ],
+  "date": "2022.12",
+  "summary": "A museum for Georgia O'Keeffe drawn from the desert landscapes of New Mexico — soft, rounded galleries in the colours and forms of her paintings.",
+  "status": "Design · Studio project",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/okeeffe-1.jpg",
+    "/images/okeeffe-2.jpg",
+    "/images/okeeffe-3.jpg",
+    "/images/okeeffe-4.jpg",
+    "/images/okeeffe-5.jpg",
+    "/images/okeeffe-6.jpg",
+    "/images/okeeffe-7.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 540
+}

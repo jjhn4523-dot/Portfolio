@@ -1,0 +1,18 @@
+{
+  "title": "Landmark Tower",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Landscape"
+  ],
+  "date": "2020.11",
+  "summary": "Evening perspective of a landmark tower rising over a landscaped valley of terraces, streams and planting.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/landmark-tower-1.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 10
+}

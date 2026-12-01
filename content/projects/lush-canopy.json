@@ -1,0 +1,25 @@
+{
+  "title": "Lush — The Forest Canopy",
+  "cat": "design",
+  "tags": [
+    "Student work"
+  ],
+  "date": "2023.06",
+  "summary": "A Lush flagship in Yangpyeong, built as a light fabric canopy over the landscape — a walk-through forest that changes with the seasons and carries the brand's natural ingredients into the space.",
+  "status": "Design · Studio project",
+  "tools": "3ds Max, Rhino, V-Ray, Photoshop, AutoCAD",
+  "images": [
+    "/images/lush-canopy-1.jpg",
+    "/images/lush-canopy-2.jpg",
+    "/images/lush-canopy-3.jpg",
+    "/images/lush-canopy-4.jpg",
+    "/images/lush-canopy-5.jpg",
+    "/images/lush-canopy-6.jpg",
+    "/images/lush-canopy-7.jpg",
+    "/images/lush-canopy-8.jpg",
+    "/images/lush-canopy-9.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 530
+}

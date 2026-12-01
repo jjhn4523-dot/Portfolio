@@ -1,0 +1,18 @@
+{
+  "title": "Garden Court Top View",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2019.11",
+  "summary": "Night top view of residential towers arranged around a central garden court, with lit paths tracing the landscape.",
+  "status": "CG · Aerial",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/top-down-aerials-1.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 60
+}

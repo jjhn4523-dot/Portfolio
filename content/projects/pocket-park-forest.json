@@ -1,0 +1,18 @@
+{
+  "title": "Pocket Park Forest",
+  "cat": "vis",
+  "tags": [
+    "Landscape",
+    "Aerial"
+  ],
+  "date": "2019.08",
+  "summary": "Autumn aerial of a pocket-park forest between residential blocks.",
+  "status": "CG · Landscape aerial",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/pocket-park-forest-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 630
+}

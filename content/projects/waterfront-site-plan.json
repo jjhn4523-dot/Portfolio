@@ -1,0 +1,17 @@
+{
+  "title": "Waterfront Site Plan",
+  "cat": "vis",
+  "tags": [
+    "Site plan"
+  ],
+  "date": "2019.11",
+  "summary": "Night-toned rendered site plan of a hillside complex beside a harbour, with its central green spine lit in warm light.",
+  "status": "CG · Site plan",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/waterfront-site-plan-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 380
+}

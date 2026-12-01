@@ -1,0 +1,19 @@
+{
+  "title": "Hongseong Residential",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2019.07",
+  "summary": "Golden-hour aerial and an east-side perspective of a residential complex set into a low-rise town.",
+  "status": "CG · Aerial",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/hongseong-aerial-1.jpg",
+    "/images/hongseong-aerial-2.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 440
+}

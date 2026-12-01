@@ -1,0 +1,17 @@
+{
+  "title": "Section Perspective",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.02",
+  "summary": "Section perspective through a mixed-use building and its planted terraces.",
+  "status": "CG · Section perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/section-perspective-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 460
+}

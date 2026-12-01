@@ -1,0 +1,17 @@
+{
+  "title": "Elevated Retail Plaza",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.03",
+  "summary": "A raised retail plaza and bridge deck between towers, busy with shoppers and lit storefronts.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/retail-podiums-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 170
+}

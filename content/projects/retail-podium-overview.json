@@ -1,0 +1,17 @@
+{
+  "title": "Retail Podium Overview",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.06",
+  "summary": "Overall perspective of a commercial podium beneath a cluster of residential towers.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/retail-podium-overview-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 190
+}

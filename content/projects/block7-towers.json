@@ -1,0 +1,20 @@
+{
+  "title": "Block 7 Residential Towers",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.03",
+  "summary": "Perspectives for a multi-block residential scheme: Block 7's towers and podium, its linked-tower gateway, the sky-community lounge over the river, and the medical plaza at street level.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/block7-towers-1.jpg",
+    "/images/block7-towers-2.jpg",
+    "/images/block7-towers-3.jpg",
+    "/images/block7-towers-4.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 140
+}

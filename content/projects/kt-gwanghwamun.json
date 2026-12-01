@@ -1,0 +1,17 @@
+{
+  "title": "KT Gwanghwamun",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.03",
+  "summary": "Dusk perspective of KT's Gwanghwamun office building, focused on the glass facade and the lit street front.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/kt-gwanghwamun-1.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 120
+}

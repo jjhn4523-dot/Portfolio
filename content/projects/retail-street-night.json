@@ -1,0 +1,17 @@
+{
+  "title": "Retail Street at Night",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.07",
+  "summary": "Night view of a lit retail frontage running along the base of a residential complex.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/retail-street-night-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 200
+}

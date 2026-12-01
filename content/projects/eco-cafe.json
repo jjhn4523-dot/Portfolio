@@ -1,0 +1,18 @@
+{
+  "title": "Eco Café Garden",
+  "cat": "vis",
+  "tags": [
+    "Landscape",
+    "Aerial"
+  ],
+  "date": "2019.05",
+  "summary": "A round green-roofed café set in a lush community garden, seen from above.",
+  "status": "CG · Landscape aerial",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/eco-cafe-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 700
+}

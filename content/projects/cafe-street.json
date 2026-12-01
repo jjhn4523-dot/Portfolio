@@ -1,0 +1,17 @@
+{
+  "title": "Café Street",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2017.05",
+  "summary": "Sunlit shopping street with café terraces and planted canopies under residential towers.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/cafe-street-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 180
+}

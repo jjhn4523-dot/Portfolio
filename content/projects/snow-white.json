@@ -1,0 +1,23 @@
+{
+  "title": "Snow White House",
+  "cat": "design",
+  "tags": [
+    "Student work"
+  ],
+  "date": "2022.06",
+  "summary": "A house that retells Snow White by blending Toyo Ito's U House with Marcel Wanders' playful interiors — a ring of rooms around a snowy courtyard, each one a scene from the story.",
+  "status": "Design · Studio project",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/snow-white-1.jpg",
+    "/images/snow-white-2.jpg",
+    "/images/snow-white-3.jpg",
+    "/images/snow-white-4.jpg",
+    "/images/snow-white-5.jpg",
+    "/images/snow-white-6.jpg",
+    "/images/snow-white-7.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 550
+}

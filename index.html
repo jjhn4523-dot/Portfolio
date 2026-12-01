@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saerom Jang — Visualization & Design</title>
+<meta name="description" content="Saerom Jang — architectural and landscape visualization, exhibition and spatial design. Seoul.">
+<meta property="og:title" content="Saerom Jang — Visualization & Design">
+<meta property="og:image" content="/images/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23000%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 font-family=%22Arial%22 fill=%22%23fff%22 text-anchor=%22middle%22%3ESJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, modern gallery — images large, words small and exact.
+   IDEA: an architect's monograph index: big statement, full-bleed plate, captioned plates in a grid.
+   PICTURE: full-bleed hero render, then the work itself as large plates.
+   COLOUR and TYPE: pure white, black ink, one grey; Inter Tight display + Inter text.
+   LAYOUT: statement → full-bleed plate → two 2-col work grids → about → contact; project view = sticky spec sheet + image column. */
+:root{color-scheme:light;--bg:#fff;--ink:#0b0b0b;--mute:#8b8b8b;--line:#e9e9e9;--panel:#fff;--acc:#0b0b0b;
+--sky:#eceeec;--sun:#f4ecd9;--far:#d6dcd7;--mid:#bfcac1;--grass:#a9b9ab;--tree:#5d7564;--tree2:#7d937f;
+--stone:#f1f1ef;--stone2:#dcdcd8;--wall:#f3f3f1;--floor:#dedad2;--moss:#6b7f70}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(40px,7vw,120px) max(4vw,16px)}
+.wrap{max-width:1400px;margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(12px)}
+.bar{max-width:1400px;margin:0 auto;padding:18px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}
+.logo{font:600 15px/1 "Inter Tight",Inter,sans-serif;text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px}
+nav a{text-decoration:none;color:var(--mute);font-size:14px;padding:6px 0;transition:color .2s}
+nav a:hover{color:var(--ink)}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:500;letter-spacing:-.035em;margin:0;text-wrap:balance}
+.hero{padding-bottom:0}
+.hero h1{font-size:clamp(34px,6.2vw,84px);line-height:1;max-width:13em}
+.hero .sub{color:var(--mute);margin:24px 0 0;font-size:15px}
+.plate{margin-top:clamp(40px,6vw,96px);width:100%;height:min(78vh,56vw);overflow:hidden;background:var(--stone)}
+.plate{position:relative}
+.plate img,.ph img{width:100%;height:100%;object-fit:cover}
+.slide{all:unset;position:absolute;inset:0;cursor:pointer;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.slide.on{opacity:1;pointer-events:auto}
+.slide img{transform:scale(1.05);transition:transform 4s linear}
+.slide.on img{transform:scale(1)}
+.slide:focus-visible{outline:2px solid #fff;outline-offset:-6px}
+.scap{position:absolute;left:0;right:0;bottom:0;padding:64px max(4vw,16px) 22px;background:linear-gradient(transparent,rgba(0,0,0,.42));color:#fff;display:flex;justify-content:space-between;align-items:end;gap:16px;font-size:14px;pointer-events:none}
+.scap b{font:500 clamp(17px,2vw,24px)/1.2 "Inter Tight",sans-serif;letter-spacing:-.02em;display:block}
+.scap span{opacity:.8;white-space:nowrap}
+.dots{position:absolute;right:max(4vw,16px);top:18px;display:flex;gap:6px;z-index:2}
+.dots button{all:unset;cursor:pointer;width:28px;height:28px;display:grid;place-items:center}
+.dots button::after{content:"";width:22px;height:2px;background:rgba(255,255,255,.5)}
+.dots button[aria-current=true]::after{background:#fff}
+.dots button:focus-visible{outline:2px solid #fff}
+.plate svg,.ph svg{width:100%;height:100%;display:block}
+.note{font-size:13px;color:var(--mute);margin:10px max(4vw,16px) 0}
+.sechead{display:flex;flex-wrap:wrap;gap:10px 40px;align-items:baseline;justify-content:space-between;margin-bottom:clamp(28px,4vw,56px)}
+.sechead h2{font-size:clamp(30px,4vw,56px);line-height:1}
+.sechead h2 sup{font-size:.32em;color:var(--mute);letter-spacing:0;margin-left:6px;vertical-align:top;font-weight:400}
+.sechead p{margin:0;color:var(--mute);max-width:30em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 clamp(24px,3vw,40px)}
+.chip{font:inherit;font-size:13px;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer;white-space:nowrap}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip small{color:var(--mute);font-size:12px;margin-left:4px}.chip[aria-pressed=true] small{color:#bbb}
+.chip:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tags{color:var(--mute);font-size:12px;margin-top:6px}
+.subhead{display:flex;align-items:baseline;gap:10px;margin:clamp(8px,2vw,24px) 0 clamp(20px,3vw,32px);padding-top:16px;border-top:1px solid var(--line)}
+.subhead h3{font-size:clamp(20px,2.2vw,28px);letter-spacing:-.025em}.subhead span{color:var(--mute);font-size:13px}
+.group+.group{margin-top:clamp(56px,7vw,104px)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,80px) clamp(16px,2vw,28px)}
+.card{all:unset;cursor:pointer;display:block}
+.card:focus-visible{outline:2px solid var(--acc);outline-offset:6px}
+.ph{aspect-ratio:3/2;overflow:hidden;background:var(--stone)}
+.ph>*{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph>*{transform:scale(1.03)}
+.cap{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-size:14px}
+.cap h3{font-size:16px;letter-spacing:-.015em;line-height:1.35}
+.cap .d{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.st{color:var(--mute);font-size:13px;margin-top:2px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,6vw,96px)}
+.head{aspect-ratio:4/5;background:var(--stone);display:grid;place-items:center;overflow:hidden}
+.head img{width:100%;height:100%;object-fit:cover}
+.head span{font:500 56px "Inter Tight",sans-serif;letter-spacing:-.04em;color:var(--mute)}
+.about h2{font-size:clamp(28px,3.6vw,48px);line-height:1.05;margin-bottom:24px}
+.bio p{margin:0 0 14px;max-width:36em;font-size:16px}
+.tl{margin-top:44px}
+.lab{font-size:12px;color:var(--mute);margin:0 0 10px}
+.row{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.row .y{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.row b{font-weight:500}.row small{display:block;color:var(--mute);font-size:13px}
+.tools{max-width:40em;font-size:14px;margin:0}
+.contact{border-top:1px solid var(--line)}
+.mail{display:inline-block;font:500 clamp(28px,5.6vw,76px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.04em;text-decoration:none;overflow-wrap:anywhere;margin-top:8px}
+.mail:hover{color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:32px;font-size:14px}
+.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+footer{font-size:12px;color:var(--mute);padding:0 max(4vw,16px) 28px}
+/* project view */
+#pv{position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto}
+#pv[hidden]{display:none}
+.pvbar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px max(4vw,16px);background:rgba(255,255,255,.94);backdrop-filter:blur(12px)}
+.pvbar span{font-size:13px;color:var(--mute)}
+.pvin{max-width:1400px;margin:0 auto;padding:clamp(20px,3vw,40px) max(4vw,16px) 100px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);gap:clamp(28px,4vw,64px);align-items:start}
+.spec{position:sticky;top:76px}
+.spec h2{font-size:clamp(28px,3.2vw,44px);line-height:1.02;margin-bottom:28px}
+.spec dl{margin:0;font-size:13px;line-height:1.55}
+.spec .r{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.spec dt{color:var(--mute)}.spec dd{margin:0;white-space:pre-line}
+.pvimgs{display:grid;gap:clamp(12px,1.6vw,20px)}
+.pvimgs .pimg{background:var(--stone)}
+.pvimgs svg{width:100%;aspect-ratio:3/2;display:block}
+.pnav{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:20px}
+.btn{font:inherit;font-size:14px;min-height:44px;padding:0 18px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;border-radius:999px}
+.btn:hover{border-color:var(--ink)}
+.btn.pri{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.ghost{border-color:transparent;padding:0 4px}
+.btn.sm{min-height:34px;padding:0 12px;font-size:13px}
+.btn.warn{color:#c62828}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:820px){.pvin{grid-template-columns:1fr}.spec{position:static}}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.head{max-width:260px}.row{grid-template-columns:1fr;gap:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slide,.slide img{transition:none}.slide img{transform:none}.ph>*{transition:none}.card:hover .ph>*{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="logo" href="#top">Saerom Jang</a>
+  <nav><a href="#visualization">Visualization</a><a href="#design">Design</a><a href="#rnd">R&amp;D</a><a href="#about">About</a></nav>
+</div></header>
+
+<main id="top">
+  <section class="band hero"><div class="wrap">
+    <h1 id="heroLine"></h1>
+    <p class="sub" id="heroSub"></p>
+  </div></section>
+  <div class="plate" id="heroPlate"></div>
+
+  <section class="band" id="visualization"><div class="wrap">
+    <div class="sechead"><h2>Visualization<sup id="visN"></sup></h2><p id="visIntro"></p></div>
+    <div class="chips" id="visChips" role="group" aria-label="Filter visualization"></div>
+    <div class="grid" id="visGrid"></div>
+  </div></section>
+
+  <section class="band" id="design" style="padding-top:0"><div class="wrap">
+    <div class="sechead"><h2>Design<sup id="designN"></sup></h2><p id="designIntro"></p></div>
+    <div id="designGroups"></div>
+  </div></section>
+
+  <section class="band" id="rnd"><div class="wrap">
+    <div class="sechead"><h2>Tools &amp; R&amp;D<sup id="rndN"></sup></h2><p id="rndIntro"></p></div>
+    <div class="grid" id="rndGrid"></div>
+  </div></section>
+
+  <section class="band" id="about"><div class="wrap about">
+    <div><div class="head" id="head"></div></div>
+    <div>
+      <h2 id="aboutTitle"></h2>
+      <div class="bio" id="bio"></div>
+      <div class="tl"><p class="lab">Experience</p><div id="exp"></div></div>
+      <div class="tl"><p class="lab">Education</p><div id="edu"></div></div>
+      <div class="tl"><p class="lab">Certifications</p><div id="certs"></div></div>
+      <div class="tl"><p class="lab">Tools</p><p class="tools" id="tools"></p></div>
+    </div>
+  </div></section>
+
+  <section class="band contact" id="contact"><div class="wrap">
+    <p class="lab">Contact</p>
+    <a class="mail" id="mail" href="#"></a>
+    <div class="links" id="links"></div>
+  </div></section>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<div id="pv" hidden role="dialog" aria-modal="true" aria-labelledby="pvTitle">
+  <div class="pvbar"><span id="pvSec"></span><button class="btn sm" id="pvClose">Close ✕</button></div>
+  <div class="pvin" id="pvIn"></div>
+</div>
+
+
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const src=id=>String(id);
+const lines=t=>String(t||'').split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a[0]);
+
+const DEF={
+  heroLine:"I turn architecture and landscape into images people can step into.",
+  heroSub:"Saerom Jang — architectural & landscape visualization, Seoul",
+  heroImage:"",
+  visIntro:"Perspectives, aerials and site imagery for developers, studios and design groups.",
+  landIntro:"Parks, gardens, walks and courtyards — planting and light that make a place feel lived in.",
+  exhIntro:"Brand exhibitions, pop-ups and booths — from first proposal to installation on site.",
+  intIntro:"Spatial design from interior architecture studio at Hongik University, 2022–2024.",
+  designIntro:"Spatial and exhibition design — studio projects from Hongik University and brand exhibitions built for clients.",
+  aboutTitle:"Visualization artist, trained in interior architecture.",
+  bio:"I have spent eight years turning drawings into images — first at Ray-Us, an architectural visualization studio in Seoul, then freelancing on redevelopment and housing projects, and now on the landscape CG team of Samsung C&T's GSS Design Group.\nI build sites in 3ds Max, plant and scatter with Forest Pack and MultiScatter, and finish in V-Ray or D5 Render. Studying interior architecture at Hongik University taught me to design the space behind the picture, not only the picture itself.",
+  headshot:"",
+  experience:"2025 – now | Samsung C&T, GSS Design Group | Landscape CG designer (contract)\n2021 – 2023 | Freelance | Visualization for Ray-Us, Fixnine and Dongnipgun\n2016 – 2021 | Ray-Us, Seoul | Architectural visualization artist\n2012 – 2014 | Sign World | Designer",
+  education:"2021 – 2025 | Hongik University | Design Management, double major in Interior Architecture\n2009 – 2012 | Wonkwang Information Arts High School | Computer Graphics",
+  tools:"3ds Max, V-Ray, D5 Render, Forest Pack, MultiScatter, AutoCAD, Photoshop, Illustrator, InDesign, Rhino, Unreal Engine, Midjourney, Stable Diffusion",
+  email:"jjhn4523@gmail.com",
+  links:""
+};
+let S={...DEF},P=[];
+
+/* drawn plates, used only where a project has no image yet */
+function rng(seed){let h=1779033703;for(const c of String(seed))h=Math.imul(h^c.charCodeAt(0),3432918353),h=h<<13|h>>>19;return()=>{h=Math.imul(h^h>>>16,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}}
+function ridge(r,y0,amp,fill){let d=`M0 1000L0 ${y0}`;for(let x=0;x<=1600;x+=100)d+=`L${x} ${(y0+Math.sin(x/260+r()*2)*amp-r()*amp).toFixed(0)}`;return `<path d="${d}L1600 1000Z" fill="var(${fill})"/>`}
+function tree(x,y,s){return `<line x1="${x}" y1="${y}" x2="${x}" y2="${y-60*s}" stroke="var(--tree)" stroke-width="${5*s}"/><circle cx="${x}" cy="${y-90*s}" r="${48*s}" fill="var(--tree)"/><circle cx="${x-12*s}" cy="${y-102*s}" r="${30*s}" fill="var(--tree2)"/>`}
+function site(seed){const r=rng(seed);let s=`<svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="1000" fill="var(--sky)"/><circle cx="${200+r()*1200|0}" cy="${170+r()*100|0}" r="70" fill="var(--sun)"/>`;
+ s+=ridge(r,520,40,'--far')+ridge(r,640,30,'--mid');
+ const bx=260+r()*700|0,bw=280+r()*260|0,bh=260+r()*220|0;
+ s+=`<rect x="${bx}" y="${760-bh}" width="${bw}" height="${bh}" fill="var(--stone)"/><rect x="${bx+bw}" y="${760-bh+20}" width="${bw*.3|0}" height="${bh-20}" fill="var(--stone2)"/>`;
+ for(let y=760-bh+40;y<740;y+=44)s+=`<rect x="${bx+18}" y="${y}" width="${bw-36}" height="14" fill="var(--stone2)" opacity=".7"/>`;
+ s+=`<rect y="760" width="1600" height="240" fill="var(--grass)"/><path d="M${700+r()*200|0} 760L${820+r()*200|0} 760L1300 1000L300 1000Z" fill="var(--stone)" opacity=".85"/>`;
+ const ts=[];for(let i=0;i<10;i++)ts.push([r()*1600,780+r()*200]);ts.sort((a,b)=>a[1]-b[1]);
+ for(const[x,y]of ts)s+=tree(x|0,y|0,.6+(y-760)/220);
+ return s+'</svg>'}
+function room(seed){const r=rng(seed);const wx=420+r()*300|0;let s=`<svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="1000" fill="var(--wall)"/>`;
+ s+=`<path d="M0 0L500 260L1100 260L1600 0Z" fill="var(--stone)"/><path d="M0 1000L500 700L1100 700L1600 1000Z" fill="var(--floor)"/><path d="M0 0L500 260L500 700L0 1000Z" fill="var(--stone2)"/>`;
+ s+=`<rect x="${wx}" y="320" width="${200+r()*160|0}" height="300" fill="var(--sky)"/>`;
+ s+=`<rect x="${700+r()*200|0}" y="600" width="360" height="90" fill="var(--moss)"/>`+tree(1240+r()*120|0,860,.9);
+ return s+'</svg>'}
+const CATS={vis:'Visualization',design:'Design',rnd:'Tools & R&D'};
+const TAGSETS={vis:['Exterior','Landscape','Interior','Aerial','Site plan'],design:['Student work','Exhibition']};
+const OLDTAG={land:'Landscape',int:'Student work',exh:'Exhibition',vis:'Exterior'};
+function norm(p){const old=p.cat||'vis';const cat=old==='rnd'?'rnd':(old==='int'||old==='exh'||old==='design')?'design':'vis';
+ const tags=Array.isArray(p.tags)&&p.tags.length?p.tags.map(String):(OLDTAG[old]?[OLDTAG[old]]:[]);return {...p,cat,tags}}
+const filt={vis:'All',design:'All'};
+const art=p=>p.cat==='design'?room(p.id):site(p.id);
+const pic=(id,fallback,alt)=>id?`<img src="${esc(src(id))}" alt="${esc(alt)}" loading="lazy">`:fallback;
+const coverOf=p=>p.cover||(p.images||[])[0]||'';
+const shown=()=>P.filter(p=>!p.hidden);
+const listFor=c=>shown().filter(p=>p.cat===c&&(filt[c]==='All'||p.tags.includes(filt[c])));
+
+function card(p){return `<button class="card" data-open="${esc(p.id)}"><div class="ph">${pic(coverOf(p),art(p),p.title)}</div><div class="cap"><h3>${esc(p.title)}</h3><span class="d">${esc(p.date||'')}</span></div>${p.status?`<div class="st">${esc(p.status)}</div>`:''}${(p.tags||[]).length?`<div class="tags">${esc(p.tags.join(' · '))}</div>`:''}</button>`}
+function rows(t){return lines(t).map(a=>`<div class="row"><span class="y">${esc(a[0])}</span><span><b>${esc(a[1]||'')}</b>${a[2]?`<small>${esc(a[2])}</small>`:''}</span></div>`).join('')}
+
+function render(){
+ $('#heroLine').textContent=S.heroLine;$('#heroSub').textContent=S.heroSub;
+ renderHero();
+ $('#visIntro').textContent=S.visIntro||'';$('#designIntro').textContent=S.designIntro||'';
+ {const all=shown().filter(p=>p.cat==='design');$('#designN').textContent=all.length||'';$('#design').hidden=!all.length;
+  const G=[['Exhibition','Exhibition design'],['Student work','Student work']];const rest=all.filter(p=>!G.some(([t])=>p.tags.includes(t)));
+  $('#designGroups').innerHTML=G.map(([t,label])=>[label,all.filter(p=>p.tags.includes(t))]).concat(rest.length?[['Other',rest]]:[]).filter(g=>g[1].length).map(([label,l])=>`<div class="group"><div class="subhead"><h3>${esc(label)}</h3><span>${l.length}</span></div><div class="grid">${l.map(card).join('')}</div></div>`).join('')}
+ for(const c of ['vis']){const all=shown().filter(p=>p.cat===c);
+  const present=TAGSETS[c].filter(t=>all.some(p=>p.tags.includes(t))).concat([...new Set(all.flatMap(p=>p.tags))].filter(t=>!TAGSETS[c].includes(t)));
+  if(filt[c]!=='All'&&!present.includes(filt[c]))filt[c]='All';
+  $('#'+c+'Chips').innerHTML=['All',...present].map(t=>`<button class="chip" data-chip="${c}" data-tag="${esc(t)}" aria-pressed="${filt[c]===t}">${esc(t)}<small>${t==='All'?all.length:all.filter(p=>p.tags.includes(t)).length}</small></button>`).join('');
+  $('#'+c+'Chips').hidden=present.length<2;
+  const list=listFor(c);$('#'+c+'N').textContent=all.length||'';$('#'+c+'Grid').innerHTML=list.map(card).join('');
+  $(c==='vis'?'#visualization':'#design').hidden=!all.length}
+ const rnd=shown().filter(p=>p.cat==='rnd');$('#rndIntro').textContent=S.rndIntro||'';$('#rndN').textContent=rnd.length||'';$('#rndGrid').innerHTML=rnd.map(card).join('');
+ $('#head').innerHTML=S.headshot?pic(S.headshot,'','Saerom Jang'):'<span>SJ</span>';
+ $('#aboutTitle').textContent=S.aboutTitle;
+ $('#bio').innerHTML=String(S.bio||'').split('\n').filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join('');
+ $('#exp').innerHTML=rows(S.experience);$('#edu').innerHTML=rows(S.education);$('#certs').innerHTML=rows(S.certs);$('#certs').parentElement.hidden=!lines(S.certs).length;$('#tools').textContent=S.tools;
+ $('#mail').textContent=S.email;$('#mail').href='mailto:'+S.email;
+ $('#links').innerHTML=lines(S.links).filter(a=>/^(https:\/\/|\/)/.test(a[1]||'')).map(a=>`<a href="${esc(a[1])}" target="_blank" rel="noopener">${esc(a[0])} ↗</a>`).join('');
+ $('#foot').textContent='© '+new Date().getFullYear()+' Saerom Jang';
+}
+
+/* views: R&D and About live on their own pages */
+const VIEWS=['rnd','about','contact'];
+function toEl(id){const el=document.getElementById(id);if(!el)return;requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-60,behavior:'smooth'})))}
+function show(h){const v=VIEWS.includes(h)?(h==='contact'?'about':h):'';
+ if(v)document.body.dataset.view=v;else delete document.body.dataset.view;
+ document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',!!v&&a.getAttribute('href')==='#'+v));
+ if(!h||h==='top'||(v&&h!=='contact'))window.scrollTo({top:0});else toEl(h)}
+let skipHash=false;
+function route(){if(skipHash){skipHash=false;return}show(location.hash.slice(1))}
+window.addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented)return;const h=a.getAttribute('href').slice(1);
+ e.preventDefault();if(!$('#pv').hidden)closeP();show(h);if(location.hash.slice(1)!==h){skipHash=true;location.hash=h;setTimeout(()=>skipHash=false,400)}});
+
+/* hero slideshow */
+let si=0,sTimer=null,sKey='',slides=[];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function renderHero(){const vis=shown().filter(coverOf);let f=vis.filter(p=>p.featured);if(!f.length)f=vis;
+ const key=f.map(p=>p.id+coverOf(p)+p.title+p.date+p.status).join('|')+S.heroImage;if(key===sKey)return;sKey=key;slides=f;si=0;
+ const el=$('#heroPlate');
+ if(!f.length){clearInterval(sTimer);el.innerHTML=pic(S.heroImage,site('hero'),'Featured render');return}
+ el.innerHTML=f.map((p,i)=>`<button class="slide${i?'':' on'}" data-open="${esc(p.id)}" aria-label="Open ${esc(p.title)}" tabindex="${i?-1:0}">${pic(coverOf(p),'',p.title)}<div class="scap"><div><b>${esc(p.title)}</b>${esc(p.status||'')}</div><span>${esc(p.date||'')}</span></div></button>`).join('')+
+  (f.length>1?`<div class="dots">${f.map((p,i)=>`<button data-go="${i}" aria-label="Show ${esc(p.title)}" aria-current="${!i}"></button>`).join('')}</div>`:'');
+ play()}
+function go(i){const n=slides.length;if(!n)return;si=(i+n)%n;
+ document.querySelectorAll('#heroPlate .slide').forEach((s,k)=>{s.classList.toggle('on',k===si);s.tabIndex=k===si?0:-1});
+ document.querySelectorAll('#heroPlate .dots button').forEach((d,k)=>d.setAttribute('aria-current',k===si))}
+function play(){clearInterval(sTimer);if(still||slides.length<2)return;sTimer=setInterval(()=>go(si+1),3000)}
+$('#heroPlate').addEventListener('click',e=>{const d=e.target.closest('[data-go]');if(d){e.stopPropagation();go(+d.dataset.go);play()}});
+$('#heroPlate').addEventListener('mouseenter',()=>clearInterval(sTimer));
+$('#heroPlate').addEventListener('mouseleave',play);
+$('#heroPlate').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(si+1);play()}if(e.key==='ArrowLeft'){go(si-1);play()}});
+document.addEventListener('visibilitychange',()=>document.hidden?clearInterval(sTimer):play());
+
+/* project view */
+let lastFocus=null;
+function openP(id){const q=shown().find(x=>x.id===id);if(!q)return;const list=q.cat==='rnd'?shown().filter(x=>x.cat==='rnd'):q.cat==='design'?shown().filter(x=>x.cat==='design'&&(x.tags.includes('Exhibition')===q.tags.includes('Exhibition'))):listFor(q.cat).some(x=>x.id===id)?listFor(q.cat):shown().filter(x=>x.cat===q.cat),k=list.findIndex(x=>x.id===id),p=list[k];if(!p)return;if($('#pv').hidden)lastFocus=document.activeElement;
+ const imgs=p.images||[],prev=list[k-1],next=list[k+1];
+ const spec=[['Date',p.date],['Type',(p.tags||[]).join(', ')],['Description',p.summary],['Status',p.status],['Tool',p.tools]].filter(r=>r[1]);
+ $('#pvSec').textContent=CATS[p.cat]||'Visualization';
+ $('#pvIn').innerHTML=`<aside class="spec"><h2 id="pvTitle">${esc(p.title)}</h2><dl>${spec.map(([k,v])=>`<div class="r"><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></aside>
+ <div class="pvimgs">${imgs.length?imgs.map(i=>`<div class="pimg">${pic(i,'',p.title)}</div>`).join(''):`<div class="pimg">${art(p)}</div>`}</div>
+ <div class="pnav">${prev?`<button class="btn ghost" data-open="${esc(prev.id)}">← ${esc(prev.title)}</button>`:'<span></span>'}${next?`<button class="btn ghost" data-open="${esc(next.id)}">${esc(next.title)} →</button>`:''}</div>`;
+ $('#pv').hidden=false;$('#pv').scrollTop=0;document.body.style.overflow='hidden';$('#pvClose').focus()}
+function closeP(){$('#pv').hidden=true;document.body.style.overflow='';lastFocus?.focus?.()}
+document.addEventListener('click',e=>{const ch=e.target.closest('[data-chip]');if(ch){filt[ch.dataset.chip]=ch.dataset.tag;render();return}const b=e.target.closest('[data-open]');if(b)openP(b.dataset.open)});
+$('#pvClose').addEventListener('click',closeP);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#pv').hidden)closeP()});
+
+
+render();route();
+fetch('/content/index.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{S={...DEF,...(d.settings||{})};P=(d.projects||[]).map(p=>norm({...p,images:(p.images||[]).filter(Boolean)}));render()}).catch(()=>render());
+}
+</script>
+</body>
+</html>

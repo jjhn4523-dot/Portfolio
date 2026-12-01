@@ -1,0 +1,18 @@
+{
+  "title": "Block 1 Aerial",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2020.09",
+  "summary": "Dusk aerial of curving residential blocks and their landscaped courts.",
+  "status": "CG · Aerial",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/block1-aerial-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 110
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Panoramic Perspective",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.01",
+  "summary": "An extra-wide panorama of a residential district against the hills, rendered at 24,000 px for large-format printing.",
+  "status": "CG · Panorama",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/panorama-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 150
+}

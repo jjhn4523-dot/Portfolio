@@ -1,0 +1,17 @@
+{
+  "title": "SR_RoadTerrainKit",
+  "cat": "rnd",
+  "tags": [
+    "MaxScript"
+  ],
+  "date": "2026.11",
+  "summary": "Turns CAD road lines into clean road geometry and topology, conforms the road to a 3ds Max terrain, tidies the road's geometry, and blends road and ground with matching contours — automating the slow manual cleanup of curving roads.",
+  "status": "In development · MaxScript",
+  "tools": "3ds Max, MaxScript",
+  "images": [
+    "/images/road-terrain-kit-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 790
+}

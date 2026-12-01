@@ -1,0 +1,18 @@
+{
+  "title": "Incheon Airport Node",
+  "cat": "vis",
+  "tags": [
+    "Interior"
+  ],
+  "date": "2017.07",
+  "summary": "Interior perspectives of the departure hall and a daylit, planted atrium for an airport-area development.",
+  "status": "CG · Interior perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/incheon-airport-1.jpg",
+    "/images/incheon-airport-2.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 300
+}

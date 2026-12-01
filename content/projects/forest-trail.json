@@ -1,0 +1,17 @@
+{
+  "title": "Forest Trail",
+  "cat": "vis",
+  "tags": [
+    "Landscape"
+  ],
+  "date": "2019.03",
+  "summary": "A morning walk along a woodland trail between residential blocks.",
+  "status": "CG · Landscape perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/forest-trail-1.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 620
+}

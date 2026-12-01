@@ -1,0 +1,18 @@
+{
+  "title": "Linear Park at Night",
+  "cat": "vis",
+  "tags": [
+    "Landscape",
+    "Aerial"
+  ],
+  "date": "2019.09",
+  "summary": "Top view of a lit linear park and bridge threading through a dark city block.",
+  "status": "CG · Aerial",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/linear-park-night-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 90
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Inner Courtyard Plaza",
+  "cat": "vis",
+  "tags": [
+    "Landscape"
+  ],
+  "date": "2019.11",
+  "summary": "A sunlit lawn plaza wrapped by a curved, planted podium inside a residential complex.",
+  "status": "CG · Landscape perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/inner-plaza-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 690
+}

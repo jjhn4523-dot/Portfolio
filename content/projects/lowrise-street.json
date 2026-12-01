@@ -1,0 +1,17 @@
+{
+  "title": "Low-rise Street View",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2021.05",
+  "summary": "Eye-level perspective of a mixed-use podium and its retail street — storefronts, paving and street trees in evening light.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/lowrise-street-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 20
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Commercial Frontage",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.01",
+  "summary": "Overall perspective of mixed-use towers and their commercial frontage at sunset.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/commercial-frontage-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 210
+}

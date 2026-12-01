@@ -1,0 +1,17 @@
+{
+  "title": "Namsan Terrace Rooftop",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.10",
+  "summary": "Night view from a rooftop terrace looking toward Namsan Tower.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/namsan-terrace-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 420
+}

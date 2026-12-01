@@ -1,0 +1,17 @@
+{
+  "title": "Atrium Lobby",
+  "cat": "vis",
+  "tags": [
+    "Interior"
+  ],
+  "date": "2017.05",
+  "summary": "Interior perspective of a daylit multi-storey atrium lobby with timber, planting and glass lifts.",
+  "status": "CG · Interior perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/atrium-lobby-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 330
+}

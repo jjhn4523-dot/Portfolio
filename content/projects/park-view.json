@@ -1,0 +1,17 @@
+{
+  "title": "Park View Perspective",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.05",
+  "summary": "Daytime perspective of residential towers rising behind a blossoming streetside park.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/park-view-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 500
+}

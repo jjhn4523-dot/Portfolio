@@ -1,0 +1,19 @@
+{
+  "title": "Snow Scene Aerial Perspective",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2022.11",
+  "summary": "Winter aerial of a large residential complex set against snow-covered hills, and the same view at night.",
+  "status": "CG · Aerial perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/snow-aerial-1.jpg",
+    "/images/snow-aerial-2.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 40
+}

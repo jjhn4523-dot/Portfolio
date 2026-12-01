@@ -1,0 +1,21 @@
+{
+  "title": "Wave Shore — Bang & Olufsen",
+  "cat": "design",
+  "tags": [
+    "Student work"
+  ],
+  "date": "2023.12",
+  "summary": "A Bang & Olufsen flagship store on the Gangneung coast, built around one question: what kind of sound, and what kind of space, leaves a lasting impression? Wave-shaped galleries and sound-absorbing surfaces are tuned for listening.",
+  "status": "Design · Studio project",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/wave-shore-1.jpg",
+    "/images/wave-shore-2.jpg",
+    "/images/wave-shore-3.jpg",
+    "/images/wave-shore-4.jpg",
+    "/images/wave-shore-5.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 520
+}

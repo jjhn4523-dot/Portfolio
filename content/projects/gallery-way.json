@@ -1,0 +1,17 @@
+{
+  "title": "Cherry Blossom Gallery Way",
+  "cat": "vis",
+  "tags": [
+    "Landscape"
+  ],
+  "date": "2019.04",
+  "summary": "Eye-level view of a pedestrian gallery way under a canopy of cherry blossoms, with lit paving and layered planting.",
+  "status": "CG · Landscape perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/gallery-way-1.jpg"
+  ],
+  "featured": true,
+  "hidden": false,
+  "order": 610
+}

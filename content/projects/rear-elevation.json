@@ -1,0 +1,18 @@
+{
+  "title": "Rear Elevation, Day & Dusk",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2019.09",
+  "summary": "The same residential frontage seen across open ground, in afternoon light and at dusk.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/rear-elevation-1.jpg",
+    "/images/rear-elevation-2.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 250
+}

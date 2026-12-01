@@ -1,0 +1,17 @@
+{
+  "title": "Gallery Promenade",
+  "cat": "vis",
+  "tags": [
+    "Landscape"
+  ],
+  "date": "2017.11",
+  "summary": "Autumn promenade beside a commercial podium, with street trees, seating and lively foot traffic.",
+  "status": "CG · Landscape perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/gallery-promenade-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 710
+}

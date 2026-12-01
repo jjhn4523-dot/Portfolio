@@ -1,0 +1,92 @@
+backend:
+  name: github
+  repo: jjhn4523-dot/portfolio
+  branch: main
+
+site_url: /
+display_url: /
+media_folder: images
+public_folder: /images
+
+# Uploaded renders are resized to 2560px on the long side and converted to WebP.
+media_libraries:
+  default:
+    config:
+      max_file_size: 30000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2560
+          height: 2560
+
+collections:
+  - name: projects
+    label: Projects
+    label_singular: Project
+    folder: content/projects
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} · {{date}}"
+    sortable_fields: [order, title, date]
+    view_groups:
+      - { label: Category, field: cat }
+    fields:
+      - { name: title, label: Title, widget: string }
+      - name: cat
+        label: Category
+        widget: select
+        default: vis
+        options:
+          - { label: Visualization, value: vis }
+          - { label: Design, value: design }
+          - { label: Tools & R&D, value: rnd }
+      - name: tags
+        label: Tags
+        widget: select
+        multiple: true
+        required: false
+        options: [Exterior, Landscape, Interior, Aerial, Site plan, Exhibition, Student work, MaxScript, Web app]
+      - { name: date, label: "Date (YYYY.MM)", widget: string, required: false }
+      - { name: summary, label: Description, widget: text, required: false }
+      - { name: status, label: Status, widget: string, required: false, hint: "e.g. CG · Perspective, Design · Built, Proposal" }
+      - { name: tools, label: Tool, widget: string, required: false, hint: "e.g. 3ds Max, V-Ray, D5 Render, AI enhancer" }
+      - name: images
+        label: Images
+        label_singular: Image
+        widget: list
+        required: false
+        hint: The first image is the cover. Drag to reorder.
+        field: { name: image, label: Image, widget: image }
+      - { name: featured, label: Show in main slideshow, widget: boolean, default: false, required: false }
+      - { name: hidden, label: Hide from site, widget: boolean, default: false, required: false }
+      - { name: order, label: "Order (smaller comes first)", widget: number, value_type: float, default: 1000, required: false }
+
+  - name: settings
+    label: Site
+    editor: { preview: false }
+    files:
+      - name: site
+        label: Site text & About
+        file: content/settings.json
+        format: json
+        fields:
+          - { name: heroLine, label: Hero line, widget: string }
+          - { name: heroSub, label: Line under it, widget: string, required: false }
+          - { name: visIntro, label: Visualization intro, widget: text, required: false }
+          - { name: designIntro, label: Design intro, widget: text, required: false }
+          - { name: rndIntro, label: Tools & R&D intro, widget: text, required: false }
+          - { name: aboutTitle, label: About title, widget: string, required: false }
+          - { name: bio, label: "Bio (one paragraph per line)", widget: text, required: false }
+          - { name: headshot, label: Photo, widget: image, required: false }
+          - { name: experience, label: "Experience — one per line: years | where | role", widget: text, required: false }
+          - { name: education, label: "Education — years | school | major", widget: text, required: false }
+          - { name: certs, label: "Certifications — date | name | detail", widget: text, required: false }
+          - { name: tools, label: Tools, widget: text, required: false }
+          - { name: email, label: Email, widget: string }
+          - { name: links, label: "Links — one per line: Label | https://…", widget: text, required: false }
+          - { name: heroImage, label: "Hero image (only if no project is in the slideshow)", widget: image, required: false }

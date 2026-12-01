@@ -1,0 +1,18 @@
+{
+  "title": "Songsan View",
+  "cat": "vis",
+  "tags": [
+    "Landscape",
+    "Aerial"
+  ],
+  "date": "2020.03",
+  "summary": "Aerial of terraced low-rise housing and gardens with the city and Namsan beyond.",
+  "status": "CG · Aerial",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/songsan-view-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 760
+}

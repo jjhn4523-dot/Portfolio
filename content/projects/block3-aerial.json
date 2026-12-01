@@ -1,0 +1,18 @@
+{
+  "title": "Block 3 Winter Aerial",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2019.11",
+  "summary": "Winter aerial of a mixed-use block in a dense city district.",
+  "status": "CG · Aerial",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/block3-aerial-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 480
+}

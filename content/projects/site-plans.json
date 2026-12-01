@@ -1,0 +1,17 @@
+{
+  "title": "Stream Park Site Plan",
+  "cat": "vis",
+  "tags": [
+    "Site plan"
+  ],
+  "date": "2017.11",
+  "summary": "Rendered site plan of a hillside residential complex threaded by a stream park, with planting, water and paving drawn across the whole site.",
+  "status": "CG · Site plan",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/site-plans-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 370
+}

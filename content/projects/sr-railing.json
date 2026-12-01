@@ -1,0 +1,17 @@
+{
+  "title": "SR_Railing",
+  "cat": "rnd",
+  "tags": [
+    "MaxScript"
+  ],
+  "date": "2026.11",
+  "summary": "Generates railings from a selected stair or any spline: sloped or split handling at landings, glass, open, wire and perforated-panel types, glass fixings, post bases, wall and retaining-wall tops, glass division rules, saved parameters for regeneration, and clean UVs and materials for D5 Render.",
+  "status": "In development · MaxScript",
+  "tools": "3ds Max, MaxScript",
+  "images": [
+    "/images/sr-railing-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 780
+}

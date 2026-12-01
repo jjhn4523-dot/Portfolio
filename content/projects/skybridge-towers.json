@@ -1,0 +1,17 @@
+{
+  "title": "Sky Bridge Towers",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.02",
+  "summary": "Overall perspective of residential towers joined by a rooftop sky bridge.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Photoshop",
+  "images": [
+    "/images/skybridge-towers-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 470
+}

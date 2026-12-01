@@ -1,0 +1,18 @@
+{
+  "title": "Southeast Half-Aerial",
+  "cat": "vis",
+  "tags": [
+    "Exterior",
+    "Aerial"
+  ],
+  "date": "2020.08",
+  "summary": "Half-aerial of a residential complex rising from its podium and surrounding neighbourhood.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/residential-perspectives-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 260
+}

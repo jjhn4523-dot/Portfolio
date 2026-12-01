@@ -1,0 +1,17 @@
+{
+  "title": "Dongtan Amenity Walk",
+  "cat": "vis",
+  "tags": [
+    "Landscape"
+  ],
+  "date": "2019.02",
+  "summary": "A landscaped walk leading to a community amenity building under a soft evening sky.",
+  "status": "CG · Landscape perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/dongtan-amenity-1.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 750
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Residential Gate & Rear Views",
+  "cat": "vis",
+  "tags": [
+    "Exterior"
+  ],
+  "date": "2020.09",
+  "summary": "Entrance gate canopy and rear-side views for an apartment complex, day and evening.",
+  "status": "CG · Perspective",
+  "tools": "3ds Max, V-Ray, Forest Pack, Photoshop",
+  "images": [
+    "/images/residential-gate-1.jpg",
+    "/images/residential-gate-2.jpg",
+    "/images/residential-gate-3.jpg",
+    "/images/residential-gate-4.jpg"
+  ],
+  "featured": false,
+  "hidden": false,
+  "order": 320
+}
