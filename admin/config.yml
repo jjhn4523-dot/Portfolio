@@ -3,8 +3,8 @@ backend:
   repo: jjhn4523-dot/Portfolio
   branch: main
 
-site_url: /
-display_url: /
+site_url: https://saerom.space
+display_url: https://saerom.space
 media_folder: images
 public_folder: /images
 
