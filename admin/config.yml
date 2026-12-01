@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: jjhn4523-dot/portfolio
+  repo: jjhn4523-dot/Portfolio
   branch: main
 
 site_url: /
